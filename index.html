@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shreyash Thakre — Portfolio</title>
+  <meta name="description" content="Shreyash Thakre — Software Engineer. Resume, projects, and contact." />
+  <!-- Ubuntu Fonts -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&family=Ubuntu+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="topbar" role="banner">
+        <div class="logo">$ whoami</div>
+        <nav class="nav" role="navigation" aria-label="Top navigation">
+          <a href="#" data-tab="info">Info</a>
+          <a href="#" data-tab="projects">Projects</a>
+          <a href="#" data-tab="contact">Contact</a>
+        </nav>
+      </header>
+
+      <section class="hero tab-content" id="info" aria-labelledby="info-heading">
+        <div class="card">
+          <div class="card-window-controls">
+            <span class="dot red" title="Close"></span>
+            <span class="dot yellow" title="Minimize"></span>
+            <span class="dot green" title="Maximize"></span>
+          </div>
+
+          <div class="hero-body">
+            <div class="hero-left">
+              <div class="terminal-title">shreyash@ubuntu:~$ whoami</div>
+              <h1 id="info-heading" class="name">SHREYASH DILIP THAKRE</h1>
+              <p class="subtitle" id="subtitle" aria-live="polite">Software Engineer : Java, Spring Boot, Salesforce (LWC & Apex), React</p>
+
+              <div class="meta">
+                <div class="meta-row">
+                  <span>📍 Charlotte, NC</span>
+                  <span>•</span>
+                  <span>📞 +1 704-287-6483</span>
+                </div>
+                <div class="meta-row small">
+                  <a href="mailto:sthakre@charlotte.edu">✉️ sthakre@charlotte.edu</a>
+                  <a href="https://www.linkedin.com/in/shreyash-thakre-a53088213/" target="_blank">🔗 LinkedIn</a>
+                  <a href="https://github.com/Shreyash991" target="_blank">💻 GitHub</a>
+                  <a href="assets/resume/resume.pdf" download>📄 Resume</a>
+                </div>
+              </div>
+
+
+            </div>
+
+            <aside class="hero-right">
+              <h3 class="muted">shreyash@ubuntu:~$ cat skills.txt</h3>
+              <div class="skill-grid">
+                <div class="skill-pill">Java</div>
+                <div class="skill-pill">Spring Boot</div>
+                <div class="skill-pill">Salesforce</div>
+                <div class="skill-pill">React</div>
+                <div class="skill-pill">Docker</div>
+                <div class="skill-pill">Jenkins</div>
+                <div class="skill-pill">Node.js</div>
+                <div class="skill-pill">Python</div>
+                <div class="skill-pill">Go</div>
+                <div class="skill-pill">AWS</div>
+                <div class="skill-pill">TypeScript</div>
+                <div class="skill-pill">Kubernetes</div>
+                <div class="skill-pill">REST API</div>
+                <div class="skill-pill">Microservices</div>
+                <div class="skill-pill">CI/CD</div>
+              </div>
+            </aside>
+          </div>
+          <!-- Info details: Experience & Education -->
+          <div class="info-details reveal">
+            <div class="container">
+              <h2 id="exp-heading">💼 Experience & Timeline</h2>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <div class="time">June 2022 - May 2024</div>
+                  <div class="content">
+                    <h3>Persistent Systems — Software Engineer (Salesforce Technology)</h3>
+                    <p class="muted">Pune, India</p>
+                    <ul>
+                      <li>Worked on loan application platform for a financial services client, focusing on loan processing and data integration using the Salesforce platform.</li>
+                      <li>Built a portal system for a major construction industry event with automated workflows and user management features.</li>
+                      <li>Built EXCON portal with LWC, Apex, Flow Builder and integrated using Salesforce APIs.</li>
+                      <li>Implemented Jenkins jobs for CI/CD and metadata deployment.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="timeline-item">
+                  <div class="time">Dec 2021 - June 2022</div>
+                  <div class="content">
+                    <h3>Persistent Systems — Software Engineer Intern</h3>
+                    <p class="muted">Pune, India</p>
+                    <ul>
+                      <li>Developed robust event management backend services using Spring Boot framework to enhance application performance and scalability.</li>
+                      <li>Built 15+ RESTful APIs using Spring Web and Spring Data JPA for efficient data transfer and persistence.</li>
+                      <li>Applied Spring MVC architecture to organize code, improve maintainability, and accelerate feature development.</li>
+                      <li>Enhanced web security with Spring Validation, Content Security Policy, and Spring Security's role-based access control, securing application data.</li>
+                      <li>Implemented JWT authentication and session management with Spring Security to secure sensitive data.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <h2>🎓 Education</h2>
+              <div class="education-item">
+                <p><strong>University of North Carolina at Charlotte</strong></p>
+                <p class="muted">Master of Science in Computer Science</p>
+                <p class="muted">Aug 2024 - May 2026 (expected)</p>
+              </div>
+              <div class="education-item" style="margin-top: 16px;">
+                <p><strong>Savitribai Phule Pune University</strong></p>
+                <p class="muted">B.Tech, Electronics & Telecommunication</p>
+                <p class="muted">Aug 2018 - May 2022 | GPA: 3.71/4</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+  <section id="about" class="section tab-content" aria-labelledby="about-heading">
+        <div class="container">
+          <h2 id="about-heading">👨‍💻 About</h2>
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                I'm a full stack developer with experience in Salesforce (LWC, Apex), Java backend with Spring Boot, and modern frontend stacks (React).
+                I'm currently pursuing MSCS at UNC Charlotte and enjoy building scalable backend systems and developer-friendly UIs.
+              </p>
+              <p>
+                I focus on shipping clean, tested code, automating deployments with Jenkins/Docker, and integrating systems using REST and cloud services.
+              </p>
+
+              <div class="cta-row">
+                <a class="btn primary" href="assets/resume/resume.pdf" download>Download Resume</a>
+                <button class="btn outline" id="copyEmail">Copy Email</button>
+                <a class="btn ghost" href="https://www.linkedin.com/in/shreyash-thakre-a53088213/" target="_blank">LinkedIn</a>
+              </div>
+            </div>
+
+            <div class="about-terminal" aria-hidden="false">
+              <div class="term-inner">
+                <div class="term-line">shreyash@ubuntu:~$ cat about.txt</div>
+                <pre class="term-pre">╔═══════════════════════════════╗
+║  Full Stack Developer        ║
+║  Java • Spring • React        ║
+║  Salesforce • Cloud & DevOps  ║
+╚═══════════════════════════════╝
+
+Current: MSCS @ UNC Charlotte
+Focus: Backend Systems & APIs</pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Standalone experience section removed — content is embedded in Info tab -->
+
+  <section id="projects" class="section dark tab-content">
+        <div class="container">
+          <h2>🚀 Projects</h2>
+          <div class="projects-grid">
+            <article class="project">
+              <img src="assets/screenshots/crosslang.png" alt="CrossLanguageCodeSearch screenshot" onerror="this.onerror=null;this.src='assets/crosslang.svg'" />
+              <h3>Cross-Language Code Search</h3>
+              <p>A RAG (Retrieval-Augmented Generation) powered intelligent code discovery platform that helps developers search for code across multiple programming languages using AI. Built with Java microservices architecture, it uses OpenAI's vector embeddings for semantic search. Users can upload multiple repositories and find similar code patterns across Java, Python, JavaScript, and other languages using natural language queries.</p>
+              <p><strong>Tech:</strong> Java 17, Spring Boot, React, TypeScript, Qdrant Vector DB, AWS Parameter Store, Docker</p>
+              <p class="muted">Link: <a href="https://github.com/Shreyash991/CrossLanguageCodeSearch" target="_blank">GitHub</a></p>
+            </article>
+
+            <article class="project">
+              <img src="assets/screenshots/erp.png" alt="Employee retention platform" onerror="this.onerror=null;this.src='assets/erp.svg'" />
+              <h3>AI-Powered Employee Retention Platform</h3>
+              <p>A predictive analytics platform that uses machine learning to identify employees at risk of leaving and suggests personalized interventions. Features real-time dashboards, what-if scenario simulations, and advanced prediction capabilities using AI. Built with Hugging Face transformers for AI predictions and interactive Material-UI components for data visualization.</p>
+              <p><strong>Tech:</strong> Java, Spring Boot, React, PostgreSQL, Hugging Face Transformers, FastAPI, Material-UI, Docker</p>
+              <p class="muted">Link: <a href="https://github.com/Shreyash991/Employee-retention-platform" target="_blank">GitHub</a></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education moved into Info tab -->
+
+  <section id="contact" class="section contact-section tab-content">
+        <div class="container">
+          <h2>📬 Contact</h2>
+          <p>I'm currently pursuing MSCS at UNC Charlotte and open to roles in Java backend / full stack development.</p>
+
+          <div class="contact-grid">
+            <div>
+              <ul class="contact-list">
+                <li>Email: <a href="mailto:sthakre@charlotte.edu">sthakre@charlotte.edu</a></li>
+                <li>Phone: +1 704-287-6483</li>
+                <li>LinkedIn: <a href="https://www.linkedin.com/in/shreyash-thakre-a53088213/" target="_blank">/in/shreyash-thakre-a53088213</a></li>
+                <li>GitHub: <a href="https://github.com/Shreyash991" target="_blank">Shreyash991</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <!-- Simple Formspree-compatible contact form (replace action with your form endpoint) -->
+              <form id="contactForm" class="contact-form" action="https://formspree.io/f/your-id" method="POST">
+                <label for="name">Name</label>
+                <input id="name" name="name" required />
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required />
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+                <div style="display:flex;gap:8px;margin-top:8px">
+                  <button class="btn primary" type="submit">Send</button>
+                  <button class="btn ghost" type="button" id="mailtoBtn">Open Mail</button>
+                </div>
+                <input type="hidden" name="_subject" value="Portfolio Contact" />
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="container">
+          <p>© <span id="year"></span> Shreyash Dilip Thakre</p>
+        </div>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

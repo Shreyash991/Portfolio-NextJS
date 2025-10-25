@@ -1,0 +1,766 @@
+:root {
+  /* Ubuntu Yaru theme colors */
+  --ubuntu-orange: #E95420;
+  --ubuntu-purple: #772953;
+  --ubuntu-dark: #2C2C2C;
+  --ubuntu-darker: #1E1E1E;
+  --ubuntu-light-grey: #F2F2F2;
+  --ubuntu-text: #EFEFEF;
+  --ubuntu-muted: #AAAAAA;
+  --ubuntu-border: rgba(255,255,255,0.08);
+  --ubuntu-hover: rgba(233,84,32,0.1);
+  --ubuntu-accent-glow: rgba(233,84,32,0.15);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Ubuntu', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: var(--ubuntu-darker);
+  color: var(--ubuntu-text);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+
+/* Ubuntu GNOME-style top bar */
+.topbar {
+  background: var(--ubuntu-dark);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+  padding: 12px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(0,0,0,0.3);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(10px);
+}
+
+.logo {
+  color: var(--ubuntu-orange);
+  font-weight: 700;
+  font-size: 16px;
+  font-family: 'Ubuntu Mono', monospace;
+  letter-spacing: 0.5px;
+}
+
+.nav {
+  display: flex;
+  gap: 4px;
+}
+
+.nav a {
+  color: var(--ubuntu-muted);
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.nav a:hover {
+  background: var(--ubuntu-hover);
+  color: var(--ubuntu-orange);
+}
+
+.nav a.active {
+  background: var(--ubuntu-orange);
+  color: white;
+}
+
+.page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+/* Ubuntu window-style cards */
+.card {
+  background: linear-gradient(to bottom, #383838 0%, var(--ubuntu-dark) 40px);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+  border: 1px solid rgba(255,255,255,0.05);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 12px 32px rgba(233,84,32,0.15);
+  transform: translateY(-2px);
+}
+
+/* Ubuntu window controls */
+.card-window-controls {
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  display: flex;
+  gap: 10px;
+  z-index: 10;
+}
+
+.dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.dot:hover {
+  transform: scale(1.1);
+}
+
+.dot.red {
+  background: linear-gradient(135deg, #F37958 0%, #DD4814 100%);
+  box-shadow: 0 2px 4px rgba(221,72,20,0.3);
+}
+
+.dot.yellow {
+  background: linear-gradient(135deg, #F9B959 0%, #F0A830 100%);
+  box-shadow: 0 2px 4px rgba(240,168,48,0.3);
+}
+
+.dot.green {
+  background: linear-gradient(135deg, #73D216 0%, #5FB404 100%);
+  box-shadow: 0 2px 4px rgba(95,180,4,0.3);
+}
+
+/* Hero Section */
+.hero {
+  margin-bottom: 32px;
+}
+
+.hero-body {
+  display: flex;
+  gap: 48px;
+  align-items: flex-start;
+  padding: 48px 32px 32px 32px;
+}
+
+.hero-left {
+  flex: 2;
+}
+
+.hero-right {
+  flex: 1;
+  min-width: 280px;
+}
+
+.terminal-title {
+  color: var(--ubuntu-orange);
+  font-family: 'Ubuntu Mono', monospace;
+  margin-bottom: 16px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.name {
+  font-size: 48px;
+  margin: 0 0 16px 0;
+  line-height: 1.1;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--ubuntu-text) 0%, var(--ubuntu-orange) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.mono {
+  font-family: 'Ubuntu Mono', monospace;
+  font-weight: 700;
+}
+
+.subtitle {
+  color: var(--ubuntu-muted);
+  margin: 0 0 24px 0;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+/* Meta info */
+.meta {
+  margin-bottom: 24px;
+}
+
+.meta-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  color: var(--ubuntu-muted);
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.meta-row span {
+  font-size: 14px;
+}
+
+.meta-row.small {
+  margin-top: 8px;
+}
+
+.meta-row a {
+  color: var(--ubuntu-orange);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.meta-row a:hover {
+  color: #FF6A33;
+  text-decoration: underline;
+}
+
+/* Right sidebar skills */
+.muted {
+  color: var(--ubuntu-muted);
+}
+
+.skill-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.skill-pill {
+  background: rgba(255,255,255,0.05);
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--ubuntu-border);
+  color: var(--ubuntu-muted);
+  font-weight: 500;
+  font-size: 12px;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.skill-pill:hover {
+  background: var(--ubuntu-hover);
+  border-color: var(--ubuntu-orange);
+  color: var(--ubuntu-orange);
+}
+
+/* Section styling */
+.section {
+  padding: 48px 0;
+}
+
+.section.dark {
+  background: linear-gradient(to bottom, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.1) 100%);
+  border-top: 1px solid rgba(255,255,255,0.03);
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+  margin: 32px 0;
+  border-radius: 12px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+h2 {
+  margin: 0 0 32px 0;
+  color: var(--ubuntu-text);
+  font-size: 32px;
+  font-weight: 700;
+  padding-bottom: 16px;
+  border-bottom: 2px solid var(--ubuntu-orange);
+  display: inline-block;
+}
+
+h3 {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--ubuntu-text);
+}
+
+/* Timeline */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-top: 32px;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 32px;
+  position: relative;
+  padding-left: 24px;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--ubuntu-orange);
+  box-shadow: 0 0 0 4px rgba(233,84,32,0.2);
+}
+
+.timeline-item .time {
+  color: var(--ubuntu-orange);
+  font-weight: 600;
+  font-size: 14px;
+  padding-top: 2px;
+}
+
+.timeline-item .content {
+  background: rgba(255,255,255,0.03);
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 3px solid var(--ubuntu-orange);
+}
+
+.timeline-item .content ul {
+  margin: 12px 0 0 20px;
+  padding: 0;
+}
+
+.timeline-item .content li {
+  margin-bottom: 8px;
+  color: var(--ubuntu-muted);
+  line-height: 1.6;
+}
+
+/* Info details */
+.info-details {
+  margin-top: 48px;
+  padding-top: 32px;
+  border-top: 1px solid var(--ubuntu-border);
+}
+
+.education-item {
+  background: rgba(255,255,255,0.02);
+  padding: 16px;
+  border-radius: 8px;
+  border-left: 3px solid var(--ubuntu-orange);
+  margin-top: 16px;
+}
+
+.education-item p {
+  margin: 4px 0;
+}
+
+.education-item strong {
+  color: var(--ubuntu-text);
+  font-size: 18px;
+}
+
+/* About section */
+.about-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.about-text p {
+  color: var(--ubuntu-muted);
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.cta-row {
+  margin-top: 24px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Ubuntu-style buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  font-family: 'Ubuntu', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn.primary {
+  background: var(--ubuntu-orange);
+  color: white;
+  box-shadow: 0 2px 8px rgba(233,84,32,0.3);
+}
+
+.btn.primary:hover {
+  background: #FF6A33;
+  box-shadow: 0 4px 12px rgba(233,84,32,0.4);
+  transform: translateY(-2px);
+}
+
+.btn.outline {
+  background: transparent;
+  border: 2px solid var(--ubuntu-orange);
+  color: var(--ubuntu-orange);
+}
+
+.btn.outline:hover {
+  background: var(--ubuntu-hover);
+}
+
+.btn.ghost {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid var(--ubuntu-border);
+  color: var(--ubuntu-text);
+}
+
+.btn.ghost:hover {
+  background: rgba(255,255,255,0.08);
+}
+
+/* Terminal display */
+.about-terminal {
+  background: var(--ubuntu-dark);
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid var(--ubuntu-border);
+  font-family: 'Ubuntu Mono', monospace;
+  color: var(--ubuntu-text);
+  box-shadow: inset 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.term-inner {
+  padding: 12px;
+}
+
+.term-line {
+  color: var(--ubuntu-orange);
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.term-pre {
+  white-space: pre-wrap;
+  color: var(--ubuntu-muted);
+  line-height: 1.6;
+}
+
+/* Projects grid */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 32px;
+  margin-top: 32px;
+}
+
+.project {
+  background: var(--ubuntu-dark);
+  padding: 0;
+  border-radius: 12px;
+  border: 1px solid var(--ubuntu-border);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  min-height: 400px;
+}
+
+.project:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(233,84,32,0.2);
+  border-color: var(--ubuntu-orange);
+}
+
+.project img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-bottom: 3px solid var(--ubuntu-orange);
+}
+
+.project h3 {
+  margin: 20px 20px 12px 20px;
+  color: var(--ubuntu-text);
+  font-size: 18px;
+}
+
+.project p {
+  margin: 0 20px 12px 20px;
+  color: var(--ubuntu-muted);
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.project p strong {
+  color: var(--ubuntu-orange);
+  font-weight: 600;
+}
+
+.project p:last-child {
+  margin-bottom: 20px;
+}
+
+/* Contact section */
+.contact-section .contact-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 24px;
+}
+
+.contact-list li {
+  margin-bottom: 16px;
+  color: var(--ubuntu-muted);
+  font-size: 16px;
+  padding-left: 24px;
+  position: relative;
+}
+
+.contact-list li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--ubuntu-orange);
+  font-weight: 700;
+}
+
+.contact-list a {
+  color: var(--ubuntu-orange);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-list a:hover {
+  color: #FF6A33;
+  text-decoration: underline;
+}
+
+/* Contact grid */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  margin-top: 32px;
+}
+
+/* Form styles */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact-form label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ubuntu-text);
+  margin-bottom: 4px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid var(--ubuntu-border);
+  color: var(--ubuntu-text);
+  padding: 12px;
+  border-radius: 6px;
+  font-family: 'Ubuntu', sans-serif;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--ubuntu-orange);
+  box-shadow: 0 0 0 3px rgba(233,84,32,0.1);
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* Footer */
+.footer {
+  margin-top: 64px;
+  padding: 32px 0;
+  color: var(--ubuntu-muted);
+  text-align: center;
+  border-top: 1px solid var(--ubuntu-border);
+  font-size: 14px;
+}
+
+/* Tab system */
+.tab-content {
+  display: none;
+}
+
+.tab-content.active {
+  display: block;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Reveal animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Global link styles */
+a {
+  color: var(--ubuntu-orange);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #FF6A33;
+}
+
+/* Responsive design */
+@media (max-width: 1024px) {
+  .hero-body {
+    flex-direction: column;
+    gap: 32px;
+  }
+  
+  .hero-right {
+    width: 100%;
+  }
+  
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  .timeline-item .time {
+    margin-bottom: 8px;
+  }
+  
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 24px 16px;
+  }
+  
+  .topbar {
+    padding: 12px 16px;
+  }
+  
+  .card {
+    border-radius: 8px;
+  }
+  
+  .hero-body {
+    padding: 32px 20px 20px 20px;
+  }
+  
+  .name {
+    font-size: 36px;
+  }
+  
+  .subtitle {
+    font-size: 16px;
+  }
+  
+  .container {
+    padding: 0 16px;
+  }
+  
+  h2 {
+    font-size: 24px;
+  }
+  
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .nav {
+    gap: 2px;
+  }
+  
+  .nav a {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+  
+  .skill-grid {
+    max-height: 200px;
+  }
+  
+  .skill-pill {
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+}
+
+/* Ubuntu-style subtle grid pattern */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: 
+    repeating-linear-gradient(0deg, rgba(255,255,255,0.02) 0px, transparent 1px, transparent 40px),
+    repeating-linear-gradient(90deg, rgba(255,255,255,0.02) 0px, transparent 1px, transparent 40px);
+  opacity: 0.5;
+  z-index: -1;
+}
+
+/* Ubuntu accent gradient overlay */
+body::after {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 300px;
+  background: radial-gradient(ellipse at top, rgba(233,84,32,0.1) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: -1;
+}
